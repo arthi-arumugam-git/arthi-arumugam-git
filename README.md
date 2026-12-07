@@ -1,3 +1,5 @@
+<a href="https://www.irthlabs.com"><img src="assets/irth-labs-banner.png" alt="Irth Labs: find the numbers that are wrong, before they cost you. App security, AI evals, usage and cost tracking, data cleanup." width="100%"></a>
+
 ### Arthi Arumugam · Founder, [Irth Labs](https://www.irthlabs.com)
 
 I find numbers that are wrong while nothing raises: eval scores, retrieval metrics, token usage, cost accounting, and the security checks AI-built apps skip.
