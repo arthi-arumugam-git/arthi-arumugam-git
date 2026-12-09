@@ -6,7 +6,7 @@ I work on one kind of bug: a number comes out wrong and nothing raises. Eval sco
 
 ---
 
-**Open-source work.** 91 pull requests across 51 organisations, 29 merged after maintainer review, 9 of them in the UK AI Security Institute's [inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals). Others are merged at EleutherAI, AI2, TruLens, Pydantic, Mistral AI, dbt Labs, Haystack, LiveKit, Pipecat, Roboflow and Unsloth. Each fix ships a test that fails before it and passes after.
+**Open-source work.** 92 pull requests across 51 organisations, 30 merged after maintainer review, 9 of them in the UK AI Security Institute's [inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals). Others are merged at EleutherAI, AI2, TruLens, Pydantic, Mistral AI, dbt Labs, Haystack, LiveKit, Pipecat, Roboflow and Unsloth. Each fix ships a test that fails before it and passes after.
 
 - **Evals:** sycophancy, AgentHarm and CyberSecEval scores that reported 0 when nothing was measured.
 - **Retrieval metrics:** TruLens recall, precision and IR metrics that silently mis-scored.
